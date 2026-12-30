@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "de-azure-data-factory-prac"
+		},
+		"adls_conn_accountKey": {
+			"value": ""
+		},
+		"AzureSqlDatabase1_password": {
+			"value": ""
+		},
+		"adls_conn_properties_typeProperties_url": {
+			"value": "https://kiran6strg.dfs.core.windows.net/"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "migration-db-proj-server.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "fintech-db"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "kiranadmin"
+		}
+	}
+}
