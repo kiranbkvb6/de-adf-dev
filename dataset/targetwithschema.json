@@ -1,0 +1,44 @@
+{
+	"name": "targetwithschema",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "CustomerID",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "FirstName",
+				"type": "varchar"
+			},
+			{
+				"name": "LastName",
+				"type": "varchar"
+			},
+			{
+				"name": "PlanType",
+				"type": "varchar"
+			},
+			{
+				"name": "MonthlyCharge",
+				"type": "decimal",
+				"precision": 10,
+				"scale": 2
+			},
+			{
+				"name": "SubscriptionDate",
+				"type": "date"
+			}
+		],
+		"typeProperties": {
+			"schema": "fintech",
+			"table": "testing"
+		}
+	}
+}
