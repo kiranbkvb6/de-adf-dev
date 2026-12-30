@@ -1,0 +1,16 @@
+{
+	"name": "sql_targetG",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "fintech",
+			"table": "testing"
+		}
+	}
+}
