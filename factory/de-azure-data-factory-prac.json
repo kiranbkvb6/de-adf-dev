@@ -1,0 +1,16 @@
+{
+	"name": "de-azure-data-factory-prac",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "westus3",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4e2d1475-d7e6-411e-ba21-c10b6bcdd8c9",
+		"tenantId": "5f909f72-ceb8-46aa-9a15-b61d536c322c"
+	}
+}
